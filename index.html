@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поиск по билетам</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">билеты<span>.js</span></div>
+  <div class="logo-sub">JS · DOM · Vue.js</div>
+</div>
+
+<div class="wrap">
+
+  <div class="search-wrap">
+    <div class="search-icon">⌕</div>
+    <input
+      id="search-input"
+      class="search-input"
+      type="text"
+      placeholder="Введи слово из вопроса... например: forEach, localStorage, ref, emit"
+      autocomplete="off"
+      spellcheck="false"
+    >
+    <button class="clear-btn" id="clear-btn" onclick="clearSearch()">✕</button>
+  </div>
+
+  <div class="stats-bar" id="stats-bar"></div>
+
+  <div id="results"></div>
+
+  <div class="empty" id="empty" style="display:none">
+    <div class="empty-icon">🔍</div>
+    <div class="empty-title">Ничего не найдено</div>
+    <div class="empty-sub">Попробуй другое слово</div>
+  </div>
+
+  <div class="hint" id="hint">
+    <div class="hint-title">Примеры поиска</div>
+    <div class="hint-tags" id="hint-tags"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
